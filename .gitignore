@@ -23,9 +23,4 @@ dist-ssr
 *.sln
 *.sw?
 
-# Archivos internos de Visual Studio
-.vs/
 
-# Dependencias y compilación
-node_modules/
-dist/
