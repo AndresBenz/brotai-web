@@ -3,9 +3,11 @@
     "",
     "\\public",
     "\\src",
+    "\\src\\assets",
     "\\src\\components",
-    "\\src\\types"
+    "\\src\\types",
+    "\\src\\utils"
   ],
-  "SelectedNode": "\\src\\index.css",
+  "SelectedNode": "\\src\\assets\\hero.png",
   "PreviewInSolutionExplorer": false
 }
