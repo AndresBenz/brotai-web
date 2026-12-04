@@ -1,14 +1,18 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import ServiceCard from './components/ServiceCard'
+import Services from "./components/Services"
 
 function App() {
     return (
-        <div>
+        <>
             <Navbar />
-            <Hero />
 
-        </div>
+            <main>
+                <Hero />
+                <Services />
+            </main>
+        </>
     )
 }
 
