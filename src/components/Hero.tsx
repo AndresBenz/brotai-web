@@ -18,11 +18,11 @@ const benefits = [
     {
         icon: Leaf,
         title: "Cuidado profesional",
-        description: "Atención a cada detalle"
+        description: "AtenciÃ³n a cada detalle"
     },
     {
         icon: CalendarCheck,
-        title: "Atención personalizada",
+        title: "AtenciÃ³n personalizada",
         description: "Adaptada a tus necesidades"
     }
 ]
@@ -43,7 +43,7 @@ function Hero() {
                     <div className="max-w-3xl">
 
                         <span className="inline-block text-lime-300 text-sm font-semibold uppercase tracking-widest mb-6">
-                            Jardinería profesional · Zona Norte
+                            JardinerÃ­a profesional Â· Zona Norte
                         </span>
 
                         <h1 className="text-5xl md:text-7xl font-bold text-white leading-tight mb-6">
@@ -54,8 +54,8 @@ function Hero() {
                         </h1>
 
                         <p className="text-lg md:text-xl text-gray-200 max-w-xl leading-relaxed mb-10">
-                            Transformamos y cuidamos tu jardín
-                            con dedicación, compromiso y atención
+                            Transformamos y cuidamos tu jardÃ­n
+                            con dedicaciÃ³n, compromiso y atenciÃ³n
                             a cada detalle.
                         </p>
 

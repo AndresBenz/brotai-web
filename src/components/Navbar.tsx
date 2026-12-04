@@ -10,7 +10,7 @@ const links: NavLink[] = [
     { name: "Inicio", href: "#inicio" },
     { name: "Servicios", href: "#servicios" },
     { name: "Nosotros", href: "#nosotros" },
-    { name: "Galería", href: "#galeria" },
+    { name: "GalerÃ­a", href: "#galeria" },
     { name: "Contacto", href: "#contacto" }
 ]
 
@@ -55,7 +55,7 @@ function Navbar() {
                     type="button"
                     className="md:hidden text-green-900 p-2"
                     onClick={() => setIsOpen(!isOpen)}
-                    aria-label={isOpen ? "Cerrar menú" : "Abrir menú"}
+                    aria-label={isOpen ? "Cerrar menÃº" : "Abrir menÃº"}
                     aria-expanded={isOpen}
                     aria-controls="mobile-menu"
                 >

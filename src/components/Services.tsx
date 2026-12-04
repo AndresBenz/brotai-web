@@ -13,17 +13,17 @@ import ServiceCard from "./ServiceCard"
 const services = [
     {
         title: "Corte de pasto",
-        description: "Corte y mantenimiento del césped para lograr un jardín limpio, uniforme y saludable.",
+        description: "Corte y mantenimiento del cÃ©sped para lograr un jardÃ­n limpio, uniforme y saludable.",
         icon: Scissors
     },
     {
         title: "Desmalezado",
-        description: "Eliminación de malezas y vegetación no deseada para recuperar tus espacios verdes.",
+        description: "EliminaciÃ³n de malezas y vegetaciÃ³n no deseada para recuperar tus espacios verdes.",
         icon: Sprout
     },
     {
         title: "Mantenimiento de jardines",
-        description: "Planes de mantenimiento semanal y quincenal adaptados a las necesidades de tu jardín.",
+        description: "Planes de mantenimiento semanal y quincenal adaptados a las necesidades de tu jardÃ­n.",
         icon: CalendarCheck
     },
     {
@@ -37,7 +37,7 @@ const services = [
         icon: Shovel
     },
     {
-        title: "Diseño de jardines",
+        title: "DiseÃ±o de jardines",
         description: "Propuestas para renovar tus espacios verdes utilizando plantas y elementos decorativos.",
         icon: Flower2
     }
